@@ -1,0 +1,4 @@
+Charset,UTF-8
+type,shell
+name,Left-Handed Needle
+directory,left_handed_needle
